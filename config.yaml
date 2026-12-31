@@ -1,0 +1,19 @@
+# Canale Coccinelle (video per bambini con Lalla). Questo repo pubblica; i video finiti stanno in Motore-3D (privato).
+canale:
+  id: ""            # UC... : lo scrive da solo "Collega YouTube"
+  lingua: "it"      # predefinita; ogni scheda puo' avere la sua "lingua"
+motore: "DeployGio/Motore-3D"   # da qui si prendono i video finiti
+google:
+  client_id: ""     # vuoto: si usa la variabile YT_CLIENT_ID del repo
+video:
+  fuso_orario: "Europe/Zurich"
+  categoria_youtube: 1      # 1 = Film e animazione
+  per_bambini: true         # obbligatorio per legge (COPPA): i video sono fatti per bambini
+  privacy: "private"        # predefinita: niente diventa pubblico se la scheda non lo dice
+
+# Nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento.
+tiktok_buffer_canale: ""
+# Etichetta "generato con IA" su TikTok (Gio 30/12).
+tiktok_etichetta_ia: true
+# Gio 31/12: niente copertina attaccata in fondo al video su TikTok (rovina il video), la mette lui a mano.
+tiktok_copertina_in_fondo: false
