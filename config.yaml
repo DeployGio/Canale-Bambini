@@ -4,7 +4,7 @@ canale:
   lingua: "it"      # predefinita; ogni scheda puo' avere la sua "lingua"
 motore: "DeployGio/Motore-3D"   # da qui si prendono i video finiti
 google:
-  client_id: ""     # vuoto: si usa la variabile YT_CLIENT_ID del repo
+  client_id: "98362671426-5b2q6022vkk1c3qf4eu4tu0tobqiclvp.apps.googleusercontent.com"   # non e' segreto; la chiave sta nel secret YT_CLIENT_SECRET
 video:
   fuso_orario: "Europe/Zurich"
   categoria_youtube: 1      # 1 = Film e animazione
