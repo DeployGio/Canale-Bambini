@@ -1,6 +1,6 @@
 # Canale Coccinelle (video per bambini con Lalla). Questo repo pubblica; i video finiti stanno in Motore-3D (privato).
 canale:
-  id: ""            # UC... : lo scrive da solo "Collega YouTube"
+  id: "UCPpqlG9bJGbUTtWCpe5YZaQ"            # UC... : lo scrive da solo "Collega YouTube"
   lingua: "it"      # predefinita; ogni scheda puo' avere la sua "lingua"
 motore: "DeployGio/Motore-3D"   # da qui si prendono i video finiti
 google:
